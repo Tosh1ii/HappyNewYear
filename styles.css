@@ -205,11 +205,11 @@ body {
 /* Позиции кнопок-картинок в локациях */
 #hotspot-hall-quiz { left: 25%; top: 48%; }
 #hotspot-hall-2 { left: 52%; top: 55%; margin: 1px !important; margin-top: 207px !important; margin-left: 124px !important; }
-#hotspot-hall-3 { left: 79%; top: -41%; margin: 0px; margin-top: -99px; margin-left: -155px; height: 57px; width: 55px; position: relative; }
+#hotspot-hall-3 { left: 79%; top: -41%; margin: 0px; margin-top: -99px; margin-left: -155px; height: 57px; width: 55px; position: absolute; }
 
 #hotspot-street-story { left: 25%; top: 52%; margin: 0px; width: 183px; height: 209px; margin-top: 127px; margin-left: 70px; margin-right: 3px; }
-#hotspot-street-2 { left: 52%; top: 60%; margin: 3px; width: 86px; margin-left: 83px; margin-top: 198px; position: fixed; }
-#hotspot-street-3 { left: 78%; top: 52%; width: 70px; margin: 0px; margin-top: -135px; margin-right: -30px; margin-left: -31px; position: fixed; }
+#hotspot-street-2 { left: 52%; top: 60%; margin: 3px; width: 86px; margin-left: 83px; margin-top: 198px; position: relative; }
+#hotspot-street-3 { left: 79%; top: 19%; width: 70px; margin: 0px; margin-top: -135px; margin-right: -30px; margin-left: -31px; position: relative; }
 
 #hotspot-corridor-quiz { left: 50%; top: 45%; margin: 0px; margin-left: 73px; margin-top: 78px; position: relative; }
 #hotspot-corridor-story { left: 24%; top: 29%; position: relative; }
