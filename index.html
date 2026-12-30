@@ -7,7 +7,28 @@
   <link rel="stylesheet" href="styles.css" />
   <style>
     #hotspot-hall-quiz {
-      height: 369px;
+      height: 348px;
+      background-color: rgba(240, 240, 240, 0);
+      border-style: none;
+      position: absolute;
+      top: 43%;
+      left: 24%;
+      padding-right: 0px;
+      padding-left: 0px;
+      padding-bottom: 0px;
+      padding-top: 0px;
+      width: 338px !important;
+    }
+    #hotspot-corridor-gallery2 {
+      right: 0px;
+      padding-right: 0px;
+      padding-left: 0px;
+      padding-bottom: 0px;
+      padding-top: 0px;
+      height: 122px;
+      width: 53px;
+      left: 20%;
+      top: 55%;
     }
   </style>
 </head>
@@ -16,82 +37,79 @@
     <!-- 1. Приветственный экран -->
     <section id="screen-welcome" class="screen active">
       <div class="overlay-card-1">
-        <h1 style="margin-top: -103px; margin-bottom: 0px; text-align: center; text-indent: -7px; word-spacing: -5px; line-height: 1.2;">С новым годом, Ханьсюэ</h1>
-        <p style="margin-top: 10px; margin-bottom: 10px; text-align: center; padding-left: 21px; padding-right: 32px; line-height: 1.2;">Ханьсюэ, спешу поздравить тебя с новым годом. Я очень рад, что этот новый год ты проводишь с нами! Вообще ты настолько быстро влился в флуд, что я уже не представляю, что тебя когда не было. Ты неотъемлемая часть флуда, помни об этом!</p>
-        <p style="margin-top: 0px; margin-bottom: 0px; padding-right: 35px; padding-left: 13px; line-height: 1.2; text-align: center;">А вот и подарок от меня! Возмоность окунуться в рождественскую атмосферу твоего с Жун Цзю дома. Тыкай во всё что можешь, читай книги, ищу конверты с письмами и поздравлениями и напрягай мозг.</p>
-        <p style="margin-top: 10px; margin-bottom: 6px; text-align: right; text-indent: 88px; padding-right: 77px;">Удачи!</p>
+        <h1 class='h1_hello'>С новым годом, Ханьсюэ</h1>
+        <p class='p_hello'>Ханьсюэ, спешу поздравить тебя с новым годом. Я очень рад, что этот новый год ты проводишь с нами! Вообще ты настолько быстро влился в флуд, что я уже не представляю, что тебя когда не было. Ты неотъемлемая часть флуда, помни об этом!</p>
+        <p  class='p_hello'>А вот и подарок от меня! Возмоность окунуться в рождественскую атмосферу твоего с Жун Цзю дома. Тыкай во всё что можешь, читай книги, ищу конверты с письмами и поздравлениями и напрягай мозг.</p>
+        <p class='p2_hello'>Удачи!</p>
       </div>
-      <button style="height: 48px; width: 143px; margin: 0px; margin-left: 242px; background-color: rgb(169, 0, 3); color: #ffffff; font-weight: 500; font-size: 24px; padding-top: 12px;" id="btn-start" class="btn" type="button" onclick="showScreen('screen-hall')">Начать</button>
+      <button id="btn-start" class="btn" type="button" onclick="showScreen('screen-hall')">Начать</button>
     </section>
 
     <!-- 2. Главный зал -->
     <section id="screen-hall" class="screen">
-      <button id="hotspot-hall-quiz" class="img-btn" type="button" aria-label="Квиз зала">
-        <img style="height: 325px; padding: 0px; width: 333px; margin: 23px; margin-top: 329px; margin-right: 0px; margin-bottom: 0px; margin-left: 77px;" src="assets/img/hall_quiz.png" alt="Квиз зала" onerror="this.style.display='none'" />
+      <button id="hotspot-hall-quiz" type="button" aria-label="Квиз зала" class="img-btn-9">
+        <img src="assets/img/hall_quiz.png" alt="Квиз зала" id='hall_1'>
       </button>
-      <button style="height: 60px; width: 88px; margin: -55px;" id="hotspot-hall-2" class="img-btn-1" type="button" aria-label="Записка в зале">
-        <img style="height: 59px; margin-top: 0px; margin-left: 0px;" src="assets/img/hall_2.png" alt="Записка в зале" onerror="this.style.display='none'" />
+      <button id="hotspot-hall-2" class="img-btn-1" type="button" aria-label="Записка в зале">
+        <img src="assets/img/hall_2.png" alt="Записка в зале" id='hall_2'>
       </button>
       <button id="hotspot-hall-3" class="img-btn-5" type="button" aria-label="Рамка в зале">
-        <img style="margin-top: 0px; margin-right: 0px; height: 78px;" src="assets/img/hall_3.png" alt="Рамка в зале" onerror="this.style.display='none'" />
+        <img src="assets/img/hall_3.png" alt="Рамка в зале" id='hall_3'>
       </button>
 
       <div class="nav-bar">
-        <button style="background-color: #de0d18;" id="btn-hall-to-street" class="btn secondary" type="button" onclick="showScreen('screen-street')">На улицу</button>
-        <button style="background-color: #de0d18;" id="btn-hall-to-corridor" class="btn secondary" type="button" onclick="showScreen('screen-corridor')">В коридор</button>
+        <button id="btn-hall-to-street" class="btn secondary" type="button" onclick="showScreen('screen-street')">На улицу</button>
+        <button id="btn-hall-to-corridor" class="btn secondary" type="button" onclick="showScreen('screen-corridor')">В коридор</button>
       </div>
     </section>
 
     <!-- 3. Улица -->
     <section id="screen-street" class="screen">
       <button id="hotspot-street-story" class="img-btn-6" type="button" aria-label="История на улице">
-        <img src="assets/img/st_story.png" alt="История на улице" onerror="this.style.display='none'" class="img-btn-6"/>
+        <img src="assets/img/st_story.png" alt="История на улице" id="st_1"/>
       </button>
       <button id="hotspot-street-2" class="img-btn-7" type="button" aria-label="Скамейка">
-        <img src="assets/img/st_2.png" alt="Скамейка" onerror="this.style.display='none'" class="img-btn-7"/>
+        <img src="assets/img/st_2.png" alt="Скамейка" id="st_2"/>
       </button>
       <button id="hotspot-street-3" class="img-btn-8" type="button" aria-label="Почтовый ящик">
-        <img src="assets/img/st_3.png" alt="Почтовый ящик" onerror="this.style.display='none'" class="img-btn-8"/>
+        <img src="assets/img/st_3.png" alt="Почтовый ящик" id="st_3"/>
       </button>
 
       <div class="nav-bar">
-        <button style="background-color: #de0d18;" id="btn-street-to-hall" class="btn secondary" type="button" onclick="showScreen('screen-hall')">В дом</button>
-        <button style="color: #000000; background-color: #de0d18;" id="btn-street-to-corridor" class="btn secondary" type="button" onclick="showScreen('screen-corridor')">В коридор</button>
+        <button id="btn-street-to-hall" class="btn secondary" type="button" onclick="showScreen('screen-hall')">В дом</button>
+        <button id="btn-street-to-corridor" class="btn secondary" type="button" onclick="showScreen('screen-corridor')">В коридор</button>
       </div>
     </section>
 
     <!-- 4. Коридор -->
     <section id="screen-corridor" class="screen">
-      <button style="margin-top: 76px; margin-left: 67px;" id="hotspot-corridor-quiz" class="img-btn" type="button" aria-label="Квиз коридора">
-        <img style="margin-top: 0px; margin-right: 0px; margin-left: 0px; height: 118px;" src="assets/img/cor_quiz.png" alt="Квиз коридора" onerror="this.style.display='none'" />
+      <button id="hotspot-corridor-quiz" class="img-btn" type="button" aria-label="Квиз коридора">
+        <img src="assets/img/cor_quiz.png" alt="Квиз коридора" id='cor_1'>
       </button>
-      <button style="margin-top: -111px; margin-left: 182px;" id="hotspot-corridor-story" class="img-btn-2" type="button" aria-label="История в коридоре">
-        <img style="height: 66px; padding: 0px; margin: -17px; margin-top: 0px; margin-left: 0px; margin-right: 0px; margin-bottom: 0px;" src="assets/img/cor_story.png" alt="История в коридоре" onerror="this.style.display='none'" />
+      <button id="hotspot-corridor-story" class="img-btn-2" type="button" aria-label="История в коридоре">
+        <img src="assets/img/cor_story.png" alt="История в коридоре" id='cor_2'>
       </button>
-      <button style="height: 113px; margin-top: 59px; margin-right: 0px; margin-left: -5px;" id="hotspot-corridor-gallery1" class="img-btn" type="button" aria-label="Альбом 1">
-        <img style="height: 114px; margin: 0px;" src="assets/img/cor_gallery1.png" alt="Альбом 1" onerror="this.style.display='none'" />
+      <button id="hotspot-corridor-gallery1" class="img-btn" type="button" aria-label="Альбом 1">
+        <img src="assets/img/cor_gallery1.png" alt="Альбом 1" id='cor_3'>
       </button>
-      <button style="padding: 0px; height: 112px; width: 41px; margin-right: -19px; margin-left: -193px; margin-top: 5px;" id="hotspot-corridor-gallery2" class="img-btn" type="button" aria-label="Альбом 2">
-        <img style="height: 103px; margin-right: -9px; margin-top: -7px;" src="assets/img/cor_gallery2.png" alt="Альбом 2" onerror="this.style.display='none'" />
+      <button id="hotspot-corridor-gallery2" class="img-btn" type="button" aria-label="Альбом 2">
+        <img src="assets/img/cor_gallery2.png" alt="Альбом 2" id='cor_4'>
       </button>
-      <button style="width: 69px; height: 77px; padding-top: 0px; margin: 0px; margin-top: 42px; margin-right: 0px; margin-left: -102px;" id="hotspot-corridor-5" class="img-btn-3" type="button" aria-label="Зеркало">
-        <img style="height: 75px; margin-right: 203px; margin-top: -3px;" src="assets/img/cor_5.png" alt="Зеркало" onerror="this.style.display='none'" />
+      <button id="hotspot-corridor-5" class="img-btn-3" type="button" aria-label="красный конверт">
+        <img src="assets/img/cor_5.png" alt="Зеркало" id='cor_5'>
       </button>
 
       <div class="nav-bar">
-        <button style="background-color: #800000 !important; color: #ffffff; outline-style: none; border-style: none;" id="btn-corridor-to-street" class="btn secondary" type="button" onclick="showScreen('screen-street')">На улицу</button>
-        <button style="background-color: #800000 !important; color: #ffffff; outline-style: none; outline-width: 0px; outline-color: rgba(255, 255, 255, 0); border-style: none;" id="btn-corridor-to-hall" class="btn secondary" type="button" onclick="showScreen('screen-hall')">В главный зал</button>
+        <button id="btn-corridor-to-street" class="btn secondary" type="button" onclick="showScreen('screen-street')">На улицу</button>
+        <button id="btn-corridor-to-hall" class="btn secondary" type="button" onclick="showScreen('screen-hall')">В главный зал</button>
       </div>
     </section>
 
     <!-- 7. Отдельный экран для спец-кнопок улицы и коридора -->
     <section id="screen-story" class="screen">
-      <div style="padding-top: 162px; padding-left: 20px; padding-right: 32px;" class="overlay-card">
-        <p id="story-text"></p><p class="MsoNormal" style="margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-112%"><span style="font-size:14.0pt;line-height:112%;font-family:&quot;Times New Roman&quot;,serif;
-mso-fareast-font-family:Arial;color:#252525" class='spann'></span><span style="font-size:14.0pt;line-height:112%;font-family:
-&quot;Times New Roman&quot;,serif"><o:p></o:p></span></p><p></p>
-        <div style="margin-top: 28px;" class="story-actions">
+      <div class="overlay-card-2">
+        <p id="story-text"></p><p class="MsoNormal"><span class='spann'></span><span><o:p></o:p></span></p><p></p>
+        <div class="story-actions">
           <button
             id="story-popup-btn"
             class="img-btn story-img-btn"
@@ -101,7 +119,7 @@ mso-fareast-font-family:Arial;color:#252525" class='spann'></span><span style="f
           >
             <img id="story-popup-img" src="assets/img/story_hint.png" alt="Подсказка" onerror="this.style.display='none'" />
           </button>
-          <button style="color: #ffffff; background-color: #800000b8 !important; border-style: none;" id="btn-story-back" class="btn" type="button" onclick="showScreen(state.lastLocation)">Назад</button>
+          <button id="btn-story-back" class="btn" type="button" onclick="showScreen(state.lastLocation)">Назад</button>
         </div>
       </div>
     </section>
@@ -110,29 +128,29 @@ mso-fareast-font-family:Arial;color:#252525" class='spann'></span><span style="f
     <section id="screen-gallery" class="screen">
       <div class="overlay-card gallery-card" id="gallery-swipe-area">
         <div class="gallery-top">
-          <span style="padding: 0px; padding-left: 39px; font-size: 21px;" id="gallery-title" class="gallery-title"></span>
+          <span id="gallery-title" class="gallery-title"></span>
           <span id="gallery-counter" class="meta-label"></span>
         </div>
 
         <div class="gallery-stage">
-          <button style="color: #800000;" id="btn-gallery-prev" class="gallery-arrow" type="button" aria-label="Предыдущее фото" onclick="prevPhoto()">&#8592;</button>
-          <img style="height: 304px; width: 107%;" id="gallery-img" src="" alt="Фото из альбома" />
-          <button style="color: #800000;" id="btn-gallery-next" class="gallery-arrow" type="button" aria-label="Следующее фото" onclick="nextPhoto()">&#8594;</button>
+          <button class="gallery-arrow" type="button" aria-label="Предыдущее фото" onclick="prevPhoto()">&#8592;</button>
+          <img id="gallery-img" src="" alt="Фото из альбома" />
+          <button id="btn-gallery-next" class="gallery-arrow" type="button" aria-label="Следующее фото" onclick="nextPhoto()">&#8594;</button>
         </div>
 
         <p id="gallery-caption" class="gallery-caption"></p>
-        <button style="background-color: #ffffff;" id="btn-gallery-back" class="btn" type="button" onclick="showScreen('screen-corridor')">Назад</button>
+        <button id="btn-gallery-back" class="btn" type="button" onclick="showScreen('screen-corridor')">Назад</button>
       </div>
     </section>
 
     <!-- Пояснение перед началом квиза -->
     <section id="screen-quiz-intro" class="screen">
-      <div class="overlay-card">
+      <div class="overlay-card-1">
         <h2 id="quiz-intro-title" class="quiz-intro-title"></h2>
-        <p style="padding: 17px; padding-left: 9px; padding-right: 21px;" id="quiz-intro-description" class="quiz-intro-description"></p>
+        <p id="quiz-intro-description" class="quiz-intro-description"></p>
         <div class="quiz-intro-actions">
-          <button style="background-color: #800000 !important; color: #ffffff; font-weight: 300; border-style: none;" id="btn-quiz-begin" class="btn" type="button" onclick="beginActiveQuiz()">Начать квиз</button>
-          <button style="background-color: #800000 !important; color: #ffffff; font-weight: 400; border-style: none;" id="btn-quiz-cancel" class="btn secondary" type="button" onclick="cancelQuizIntro()">Назад</button>
+          <button id="btn-quiz-begin" class="btn" type="button" onclick="beginActiveQuiz()">Начать квиз</button>
+          <button id="btn-quiz-cancel" class="btn secondary" type="button" onclick="cancelQuizIntro()">Назад</button>
         </div>
       </div>
     </section>
@@ -141,18 +159,18 @@ mso-fareast-font-family:Arial;color:#252525" class='spann'></span><span style="f
     <section id="screen-quiz" class="screen">
       <div style="padding-left: 34px; padding-right: 50px; height: 512px; padding-top: 27px; padding-bottom: 4px;" class="quiz-wrap">
         <div id="quiz-progress" class="meta-label"></div>
-        <h2 style="margin-top: 3px; font-size: 21px;" id="quiz-question" class="quiz-question"></h2>
-        <div style="margin-top: 3px;" id="quiz-options" class="options"></div>
-        <div style="margin-top: 5px; font-weight: 600; color: rgb(128, 0, 0);" id="quiz-feedback" class="quiz-feedback"></div>
+        <h2 id="quiz-question" class="quiz-question"></h2>
+        <div id="quiz-options" class="options"></div>
+        <div id="quiz-feedback" class="quiz-feedback"></div>
         <div id="quiz-actions" class="quiz-actions"></div>
       </div>
     </section>
 
     <!-- 8. Модальное окно с крестиком -->
     <div id="modal" class="modal" role="dialog" aria-modal="true">
-      <div style="padding: 11px; margin-right: 0px; margin-left: 0px; background-color: rgba(128, 0, 0, 0.73); font-size: 19px; font-weight: 500;" class="modal-box">
+      <div class="modal-box">
         <button id="btn-modal-close" class="close-x" type="button" aria-label="Закрыть" onclick="closeModal()">&times;</button>
-        <div style="text-align: center;" id="modal-text">Радости на сердце и мира в душе</div>
+        <div id="modal-text">Радости на сердце и мира в душе</div>
       </div>
     </div>
   </div>

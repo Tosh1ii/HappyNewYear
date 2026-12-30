@@ -86,16 +86,16 @@ const GALLERIES = {
     title: 'Фрески',
     bg: `${IMG_DIR}corridor_bg.jpg`,
     photos: [
-      { src: `${IMG_DIR}album1_1.png`, caption: '' },
-      { src: `${IMG_DIR}album1_2.png`, caption: '' },
-      { src: `${IMG_DIR}album1_3.png`, caption: '' },
-      { src: `${IMG_DIR}album1_4.png`, caption: '' },
-      { src: `${IMG_DIR}album1_5.png`, caption: '' },
-      { src: `${IMG_DIR}album1_6.png`, caption: '' },
-      { src: `${IMG_DIR}album1_7.png`, caption: '' },
-      { src: `${IMG_DIR}album1_8.png`, caption: '' },
-      { src: `${IMG_DIR}album1_9.png`, caption: '' },
-      { src: `${IMG_DIR}album1_10.png`, caption: '' }
+      { src: `${IMG_DIR}album1_1.png`},
+      { src: `${IMG_DIR}album1_2.png`},
+      { src: `${IMG_DIR}album1_3.png`},
+      { src: `${IMG_DIR}album1_4.png`},
+      { src: `${IMG_DIR}album1_5.png`},
+      { src: `${IMG_DIR}album1_6.png`},
+      { src: `${IMG_DIR}album1_7.png`},
+      { src: `${IMG_DIR}album1_8.png`},
+      { src: `${IMG_DIR}album1_9.png`},
+      { src: `${IMG_DIR}album1_10.png`}
     ]
   },
 
@@ -463,24 +463,12 @@ function nextQuestion() {
   }
 }
 
-// ========================================
-// ОБРАБОТЧИКИ КНОПОК-КАРТИНОК
-// ========================================
-
 function bindClick(id, handler) {
   const element = document.getElementById(id);
-
-  if (!element) {
-    console.warn(`Кнопка не найдена: #${id}`);
-    return;
-  }
-
   element.addEventListener('click', handler);
 }
 
 function bindHotspotHandlers() {
-
-  // ГЛАВНЫЙ ЗАЛ
 
   bindClick('hotspot-hall-quiz', () => {
     openQuizIntro('hall_10');
@@ -493,9 +481,6 @@ function bindHotspotHandlers() {
   bindClick('hotspot-hall-3', () => {
     openModal('Сил, вдохновения и побед');
   });
-
-
-  // УЛИЦА
 
   bindClick('hotspot-street-story', () => {
     openStoryScreen(
@@ -511,9 +496,6 @@ function bindHotspotHandlers() {
   bindClick('hotspot-street-3', () => {
     openModal('Желаю жить без стресса и дедлайнов!');
   });
-
-
-  // КОРИДОР
 
   bindClick('hotspot-corridor-quiz', () => {
     openQuizIntro('corridor_8');
@@ -535,20 +517,13 @@ function bindHotspotHandlers() {
   });
 
   bindClick('hotspot-corridor-5', () => {
-    openModal('В зеркале отражается праздничный дом.');
+    openModal('Здоровья и поводов для улыбки');
   });
 }
-
-// ========================================
-// ЗАПУСК
-// ========================================
 
 applyScreenBackgrounds();
 
 bindHotspotHandlers();
-
-// Если картинка квиза зала находится отдельно от кнопки,
-// подключаем к ней переход на экран квиза.
 
 const hallQuizImage = document.querySelector(
   '#screen-hall > img[src*="hall_quiz.png"]'
